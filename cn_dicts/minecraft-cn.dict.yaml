@@ -6,7 +6,7 @@
 
 ---
 name: minecraft-cn
-version: "2026-11-04"
+version: "2026-11-08"
 sort: by_weight
 ...
 
@@ -847,6 +847,7 @@ sort: by_weight
 魔咒冲突	mo zhou chong tu	100
 魔咒数据格式	mo zhou shu ju ge shi	100
 磨制	mo zhi	100
+磨制方解石	mo zhi fang jie shi	100
 磨制凝灰岩	mo zhi ning hui yan	100
 磨制凝灰岩阶梯	mo zhi ning hui yan jie ti	100
 磨制凝灰岩双层台阶	mo zhi ning hui yan shuang ceng tai jie	100
@@ -1076,6 +1077,7 @@ sort: by_weight
 方块光照	fang kuai guang zhao	100
 方块刻	fang kuai ke	100
 方块和物品复制	fang kuai he wu pin fu zhi	100
+方块环境音效	fang kuai huan jing yin xiao	100
 方块基本属性	fang kuai ji ben shu xing	100
 方块交互距离	fang kuai jiao hu ju li	100
 方块展示	fang kuai zhan shi	100
@@ -1101,6 +1103,11 @@ sort: by_weight
 方块物品	fang kuai wu pin	100
 防火	fang huo	100
 方解石	fang jie shi	100
+方解石台阶	fang jie shi tai jie	100
+方解石楼梯	fang jie shi lou ti	100
+方解石墙	fang jie shi qiang	100
+方解石柱	fang jie shi zhu	100
+方解石双层台阶	fang jie shi shuang ceng tai jie	100
 防具	fang ju	100
 方向	fang xiang	100
 放置	fang zhi	100
@@ -1625,6 +1632,7 @@ sort: by_weight
 洞穴类生物群系	dong xue lei sheng wu qun xi	100
 洞穴更新	dong xue geng xin	100
 洞穴空气	dong xue kong qi	100
+洞穴环境音效	dong xue huan jing yin xiao	100
 洞穴及悬崖	dong xue ji xuan ya	100
 洞穴蜘蛛	dong xue zhi zhu	100
 洞穴蜘蛛陷阱	dong xue zhi zhu xian jing	100
@@ -1777,6 +1785,7 @@ sort: by_weight
 雕纹铜块	diao wen tong kuai	100
 雕纹凝灰岩	diao wen ning hui yan	100
 雕纹硫黄	diao wen liu huang	100
+雕纹灵魂页岩	diao wen ling hun ye yan	100
 雕纹红砂岩	diao wen hong sha yan	100
 雕纹下界砖块	diao wen xia jie zhuan kuai	100
 雕纹朱砂	diao wen zhu sha	100
@@ -1937,6 +1946,7 @@ sort: by_weight
 探险家陶片	tan xian jia tao pian	100
 探险纹样陶片	tan xian wen yang tao pian	100
 弹性	tan xing	100
+弹性碰撞系数	tan xing peng zhuang xi shu	100
 探穴者护甲	tan xue zhe hu jia	100
 弹射物	tan she wu	100
 弹射物保护	tan she wu bao hu	100
@@ -2527,7 +2537,7 @@ sort: by_weight
 凝灰岩双层台阶	ning hui yan shuang ceng tai jie	100
 怒目怪	nu mu guai	100
 暖海	nuan hai	100
-暖水海底废墟地图	nuan shui hai di fei xu di tu	100
+暖水海底废墟	nuan shui hai di fei xu	100
 暖水海洋	nuan shui hai yang	100
 暖水海洋废墟地图	nuan shui hai yang fei xu di tu	100
 暖水深海	nuan shui shen hai	100
@@ -2605,6 +2615,7 @@ sort: by_weight
 棱镜披风	leng jing pi feng	100
 冷却	leng que	100
 冷针叶林	leng zhen ye lin	100
+冷水海底废墟	leng shui hai di fei xu	100
 冷水海洋	leng shui hai yang	100
 冷水深海	leng shui shen hai	100
 龙蛋	long dan	100
@@ -4897,6 +4908,7 @@ sort: by_weight
 青绿色染色玻璃	qing lv se ran se bo li	100
 青绿色彩绘玻璃	qing lv se cai hui bo li	100
 青绿色羊毛	qing lv se yang mao	100
+青绿色挽具	qing lv se wan ju	100
 轻功雪上飘	qing gong xue shang piao	100
 青花	qing hua	100
 氢化钠	qing hua na	100
@@ -4908,6 +4920,7 @@ sort: by_weight
 青金石染料	qing jin shi ran liao	100
 轻型	qing xing	100
 轻型测重压板	qing xing ce zhong ya ban	100
+轻型测重压力板	qing xing ce zhong ya li ban	100
 轻质测重压力板	qing zhi ce zhong ya li ban	100
 清澈的药水	qing che de yao shui	100
 清除	qing chu	100
@@ -5102,6 +5115,7 @@ sort: by_weight
 下界合金砖	xia jie he jin zhuan	100
 下界合金鹦鹉螺护甲	xia jie he jin ying wu luo hu jia	100
 下界化石	xia jie hua shi	100
+下界环境音效	xia jie huan jing yin xiao	100
 下界荒地	xia jie huang di	100
 下界交通	xia jie jiao tong	100
 下界金矿石	xia jie jin kuang shi	100
@@ -5611,6 +5625,7 @@ sort: by_weight
 赭色蛙灯	zhe se wa deng	100
 折跃门	zhe yue men	100
 珍宝纹样陶片	zhen bao wen yang tao pian	100
+阵风盾徽旗帜图案	zhen feng dun hui qi zhi tu an	100
 振动	zhen dong	100
 振动频率	zhen dong pin lv	100
 帧率	zhen lv	100
@@ -6776,6 +6791,7 @@ sort: by_weight
 石砖双层台阶	shi zhuan shuang ceng tai jie	100
 市场	shi chang	100
 石长矛	shi chang mao	100
+市场通行证	shi chang tong xing zheng	100
 矢车菊	shi che ju	100
 矢车菊盆栽	shi che ju pen zai	100
 石锄	shi chu	100
@@ -6984,6 +7000,7 @@ sort: by_weight
 水下呼吸	shui xia hu xi	100
 水下呼吸箭	shui xia hu xi jian	100
 水下火把	shui xia huo ba	100
+水下环境音效	shui xia huan jing yin xiao	100
 水下建房子	shui xia jian fang zi	100
 水下建筑	shui xia jian zhu	100
 水下峡谷	shui xia xia gu	100
