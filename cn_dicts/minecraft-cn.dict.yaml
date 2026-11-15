@@ -6,7 +6,7 @@
 
 ---
 name: minecraft-cn
-version: "2026-11-08"
+version: "2026-11-15"
 sort: by_weight
 ...
 
@@ -48,6 +48,7 @@ sort: by_weight
 白雪村庄地图	bai xue cun zhuang di tu	100
 白床	bai chuang	100
 摆设	bai she	100
+白色	bai se	100
 白色带带釉陶瓦土	bai se dai dai you tao wa tu	100
 白色带釉陶瓦	bai se dai you tao wa	100
 白色地毯	bai se di tan	100
@@ -84,6 +85,7 @@ sort: by_weight
 版本	ban ben	100
 版本类型	ban ben lei xing	100
 版本历史	ban ben li shi	100
+版本概览	ban ben gai lan	100
 版本格式	ban ben ge shi	100
 版本更新	ban ben geng xin	100
 版本号	ban ben hao	100
@@ -395,6 +397,7 @@ sort: by_weight
 趴下	pa xia	100
 爬行	pa xing	100
 爬行者	pa xing zhe	100
+排水	pai shui	100
 牌子	pai zi	100
 判定箱	pan ding xiang	100
 叛徒	pan tu	100
@@ -482,6 +485,7 @@ sort: by_weight
 喷溅药水	pen jian yao shui	100
 喷泉型基本刷石机	pen quan xing ji ben shua shi ji	100
 盆栽	pen zai	100
+碰撞体积	peng zhuang ti ji	100
 碰撞箱	peng zhuang xiang	100
 烹饪	peng ren	100
 棚屋	peng wu	100
@@ -536,8 +540,10 @@ sort: by_weight
 拼图	pin tu	100
 拼图方块	pin tu fang kuai	100
 拼图池	pin tu chi	100
+品红	pin hong	100
 品红地毯	pin hong di tan	100
 品红床	pin hong chuang	100
+品红色	pin hong se	100
 品红色马铃薯皮	pin hong se ma ling shu pi	100
 品红色带带釉陶瓦土	pin hong se dai dai you tao wa tu	100
 品红色带釉陶瓦	pin hong se dai you tao wa	100
@@ -875,7 +881,7 @@ sort: by_weight
 模式	mo shi	100
 磨石	mo shi	100
 墨水羊	mo shui yang	100
-默认皮肤包	mo ren pi fu bao	100
+默认皮肤	mo ren pi fu	100
 默认资源包	mo ren zi yuan bao	100
 末日弩	mo ri nu	100
 魔赞工作室	mo zan gong zuo shi	100
@@ -1185,10 +1191,13 @@ sort: by_weight
 分类机	fen lei ji	100
 分类器	fen lei qi	100
 分裂箭	fen lie jian	100
+粉红	fen hong	100
 粉红地毯	fen hong di tan	100
 粉红凋灵	fen hong diao ling	100
 粉红凋灵之首	fen hong diao ling zhi shou	100
+粉红花簇	fen hong hua cu	100
 粉红雏菊	fen hong chu ju	100
+粉红色	fen hong se	100
 粉红色马铃薯皮	fen hong se ma ling shu pi	100
 粉红色带带釉陶瓦土	fen hong se dai dai you tao wa tu	100
 粉红色带釉陶瓦	fen hong se dai you tao wa	100
@@ -1227,6 +1236,7 @@ sort: by_weight
 分节符	fen jie fu	100
 粉床	fen chuang	100
 分数	fen shu	100
+粉色	fen se	100
 粉色混凝土台阶	fen se hun ning tu tai jie	100
 粉色混凝土楼梯	fen se hun ning tu lou ti	100
 粉色史莱姆	fen se shi lai mu	100
@@ -1494,8 +1504,10 @@ sort: by_weight
 带桅杆	dai wei gan	100
 单调的药水	dan diao de yao shui	100
 丹尼尔罗森费尔德	dan ni er luo sen fei er de	100
+淡蓝	dan lan	100
 淡蓝地毯	dan lan di tan	100
 淡蓝床	dan lan chuang	100
+淡蓝色	dan lan se	100
 淡蓝色马铃薯皮	dan lan se ma ling shu pi	100
 淡蓝色带带釉陶瓦土	dan lan se dai dai you tao wa tu	100
 淡蓝色带釉陶瓦	dan lan se dai you tao wa	100
@@ -1538,8 +1550,10 @@ sort: by_weight
 蛋糕与橙色蜡烛	dan gao yu cheng se la zhu	100
 蛋糕与棕色蜡烛	dan gao yu zong se la zhu	100
 蛋糕与紫色蜡烛	dan gao yu zi se la zhu	100
+淡灰	dan hui	100
 淡灰地毯	dan hui di tan	100
 淡灰床	dan hui chuang	100
+淡灰色	dan hui se	100
 淡灰色马铃薯皮	dan hui se ma ling shu pi	100
 淡灰色带带釉陶瓦土	dan hui se dai dai you tao wa tu	100
 淡灰色带釉陶瓦	dan hui se dai you tao wa	100
@@ -1704,6 +1718,7 @@ sort: by_weight
 滴水石锥岩浆装置	di shui shi zhui yan jiang zhuang zhi	100
 滴水石簇	di shui shi cu	100
 底层虚空	di ceng xu kong	100
+第三方启动器	di san fang qi dong qi	100
 第三天	di san tian	100
 第三人称视角	di san ren cheng shi jiao	100
 低速拆包机	di su chai bao ji	100
@@ -1715,6 +1730,7 @@ sort: by_weight
 地狱堡垒	di yu bao lei	100
 地狱门	di yu men	100
 地狱苗	di yu miao	100
+地狱洞穴	di yu dong xue	100
 地狱更新	di yu geng xin	100
 地狱交通	di yu jiao tong	100
 地狱砖	di yu zhuan	100
@@ -1884,6 +1900,7 @@ sort: by_weight
 多人游戏详情	duo ren you xi xiang qing	100
 多彩兔	duo cai tu	100
 多彩世界更新	duo cai shi jie geng xin	100
+多叶粘土层	duo ye nian tu ceng	100
 多叶黏土层	duo ye nian tu ceng	100
 多物品	duo wu pin	100
 堆肥	dui fei	100
@@ -2152,6 +2169,7 @@ sort: by_weight
 调试功能	tiao shi gong neng	100
 调试工具	tiao shi gong ju	100
 调试界面	tiao shi jie mian	100
+调试信息	tiao shi xin xi	100
 调试选项	tiao shi xuan xiang	100
 调试属性	tiao shi shu xing	100
 调试组合键	tiao shi zu he jian	100
@@ -2394,6 +2412,7 @@ sort: by_weight
 团簇	tuan cu	100
 奶桶	nai tong	100
 奶牛	nai niu	100
+奶酪洞穴	nai lao dong xue	100
 耐力	nai li	100
 耐久	nai jiu	100
 耐久度	nai jiu du	100
@@ -2558,6 +2577,7 @@ sort: by_weight
 兰花盆栽	lan hua pen zai	100
 蓝花美耳草	lan hua mei er cao	100
 蓝床	lan chuang	100
+蓝色	lan se	100
 蓝色马铃薯皮	lan se ma ling shu pi	100
 蓝色美西螈	lan se mei xi yuan	100
 蓝色带带釉陶瓦土	lan se dai dai you tao wa tu	100
@@ -2632,6 +2652,7 @@ sort: by_weight
 漏斗	lou dou	100
 漏斗分类	lou dou fen lei	100
 漏斗矿车	lou dou kuang che	100
+漏斗计时器	lou dou ji shi qi	100
 漏斗时钟	lou dou shi zhong	100
 楼梯	lou ti	100
 礼包商	li bao shang	100
@@ -2712,6 +2733,7 @@ sort: by_weight
 硫方怪桶	liu fang guai tong	100
 硫方怪刷怪蛋	liu fang guai shua guai dan	100
 硫方怪原型	liu fang guai yuan xing	100
+流动旗帜图案	liu dong qi zhi tu an	100
 流动旗帜样式	liu dong qi zhi yang shi	100
 流动水	liu dong shui	100
 流动熔岩	liu dong rong yan	100
@@ -2861,6 +2883,7 @@ sort: by_weight
 旅行商人	lv xing shang ren	100
 绿床	lv chuang	100
 驴刷怪蛋	lv shua guai dan	100
+绿色	lv se	100
 绿色马铃薯皮	lv se ma ling shu pi	100
 绿色带带釉陶瓦土	lv se dai dai you tao wa tu	100
 绿色带釉陶瓦	lv se dai you tao wa	100
@@ -2969,6 +2992,7 @@ sort: by_weight
 高草	gao cao	100
 高草丛	gao cao cong	100
 高速拆包机	gao su chai bao ji	100
+高速熔炉	gao su rong lu	100
 高压爬行者	gao ya pa xing zhe	100
 高压爬行者陷阱	gao ya pa xing zhe xian jing	100
 疙瘩	ge da	100
@@ -3080,6 +3104,7 @@ sort: by_weight
 拐角	guai jiao	100
 怪人村民	guai ren cun min	100
 怪异的噪声	guai yi de zao sheng	100
+怪异的噪音	guai yi de zao yin	100
 怪味蛋	guai wei dan	100
 怪物	guai wu	100
 怪物磨床	guai wu mo chuang	100
@@ -3168,6 +3193,7 @@ sort: by_weight
 光源	guang yuan	100
 光源方块	guang yuan fang kuai	100
 咖啡豆	ka fei dou	100
+咖啡色	ka fei se	100
 开发	kai fa	100
 开发版	kai fa ban	100
 开发版本	kai fa ban ben	100
@@ -3361,6 +3387,8 @@ sort: by_weight
 狂风之弓	kuang feng zhi gong	100
 狂风人	kuang feng ren	100
 矿洞	kuang dong	100
+矿洞音效	kuang dong yin xiao	100
+矿透	kuang tou	100
 矿团	kuang tuan	100
 狂怒	kuang nu	100
 狂乱的鸡尾酒	kuang luan de ji wei jiu	100
@@ -3394,6 +3422,7 @@ sort: by_weight
 海绵房	hai mian fang	100
 海带	hai dai	100
 海带块	hai dai kuai	100
+海带机	hai dai ji	100
 海带种植	hai dai zhong zhi	100
 海带植株	hai dai zhi zhu	100
 海底	hai di	100
@@ -3516,6 +3545,7 @@ sort: by_weight
 黑石楼梯	hei shi lou ti	100
 黑石墙	hei shi qiang	100
 黑石双层台阶	hei shi shuang ceng tai jie	100
+黑色	hei se	100
 黑色马铃薯皮	hei se ma ling shu pi	100
 黑色带带釉陶瓦土	hei se dai dai you tao wa tu	100
 黑色带釉陶瓦	hei se dai you tao wa	100
@@ -3550,6 +3580,7 @@ sort: by_weight
 黑曜石柱	hei yao shi zhu	100
 黑曜石船	hei yao shi chuan	100
 黑曜石生产器	hei yao shi sheng chan qi	100
+黑夜	hei ye	100
 黑暗	hei an	100
 横幅	heng fu	100
 亨利	heng li	100
@@ -3683,6 +3714,7 @@ sort: by_weight
 红树树叶	hong shu shu ye	100
 红树原木	hong shu yuan mu	100
 红慈鲷	hong ci diao	100
+红色	hong se	100
 红色马铃薯皮	hong se ma ling shu pi	100
 红色蘑菇	hong se mo gu	100
 红色哞菇	hong se mou gu	100
@@ -3725,7 +3757,6 @@ sort: by_weight
 红色烟花	hong se yan hua	100
 红色羊毛	hong se yang mao	100
 红色羊毛台阶	hong se yang mao tai jie	100
-红色羊毛楼梯	hong se yang mao lou ti	100
 红色羊毛双层台阶	hong se yang mao shuang ceng tai jie	100
 红色杨树树叶	hong se yang shu shu ye	100
 红色钥匙	hong se yao shi	100
@@ -3781,6 +3812,7 @@ sort: by_weight
 桦木森林废弃营地地图	hua mu sen lin fei qi ying di di tu	100
 桦木森林丘陵	hua mu sen lin qiu ling	100
 桦木森林营地地图	hua mu sen lin ying di di tu	100
+花朵	hua duo	100
 花朵盾徽	hua duo dun hui	100
 花朵盾徽旗帜图案	hua duo dun hui qi zhi tu an	100
 花朵图案旗帜图案	hua duo tu an qi zhi tu an	100
@@ -3899,6 +3931,7 @@ sort: by_weight
 灰床	hui chuang	100
 回声	hui sheng	100
 回收	hui shou	100
+灰色	hui se	100
 灰色马铃薯皮	hui se ma ling shu pi	100
 灰色带带釉陶瓦土	hui se dai dai you tao wa tu	100
 灰色带釉陶瓦	hui se dai you tao wa	100
@@ -3970,7 +4003,9 @@ sort: by_weight
 昏暗丛林	hun an cong lin	100
 黄标	huang biao	100
 荒地	huang di	100
+黄绿	huang lv	100
 黄绿床	huang lv chuang	100
+黄绿色	huang lv se	100
 黄绿色马铃薯皮	huang lv se ma ling shu pi	100
 黄绿色带釉陶瓦	huang lv se dai you tao wa	100
 黄绿色地毯	huang lv se di tan	100
@@ -4015,6 +4050,7 @@ sort: by_weight
 黄金靴子	huang jin xue zi	100
 黄金锄	huang jin chu	100
 黄床	huang chuang	100
+黄色	huang se	100
 黄色马铃薯皮	huang se ma ling shu pi	100
 黄色带带釉陶瓦土	huang se dai dai you tao wa tu	100
 黄色带釉陶瓦	huang se dai you tao wa	100
@@ -4496,6 +4532,7 @@ sort: by_weight
 浆果丛	jiang guo cong	100
 匠心独具	jiang xin du ju	100
 降雪	jiang xue	100
+缰绳	jiang sheng	100
 僵尸	jiang shi	100
 僵尸马	jiang shi ma	100
 僵尸马披风	jiang shi ma pi feng	100
@@ -4585,6 +4622,7 @@ sort: by_weight
 举巢搬迁	ju chao ban qian	100
 举手陶片	ju shou tao pian	100
 巨人	ju ren	100
+巨人僵尸	ju ren jiang shi	100
 聚乙烯	ju yi xi	100
 局域网	ju yu wang	100
 局域网联机	ju yu wang lian ji	100
@@ -4665,6 +4703,7 @@ sort: by_weight
 桥间楼梯	qiao jian lou ti	100
 翘曲悬挂告示牌	qiao qu xuan gua gao shi pai	100
 鞘翅	qiao chi	100
+球体旗帜图案	qiu ti qi zhi tu an	100
 球体旗帜样式	qiu ti qi zhi yang shi	100
 丘陵	qiu ling	100
 秋季小更新	qiu ji xiao geng xin	100
@@ -4898,6 +4937,7 @@ sort: by_weight
 青铜鸡	qing tong ji	100
 轻灵	qing ling	100
 青绿地毯	qing lv di tan	100
+青绿色	qing lv se	100
 青绿色地毯	qing lv se di tan	100
 青绿色蜡烛	qing lv se la zhu	100
 青绿色混凝土	qing lv se hun ning tu	100
@@ -4929,6 +4969,7 @@ sort: by_weight
 情人节披风	qing ren jie pi feng	100
 青草方块	qing cao fang kuai	100
 青翠蛙明灯	qing cui wa ming deng	100
+青色	qing se	100
 青色马铃薯皮	qing se ma ling shu pi	100
 青色带带釉陶瓦土	qing se dai dai you tao wa tu	100
 青色带釉陶瓦	qing se dai you tao wa	100
@@ -5105,6 +5146,7 @@ sort: by_weight
 下界反应堆	xia jie fan ying dui	100
 下界反应核	xia jie fan ying he	100
 下界反应器	xia jie fan ying qi	100
+下界洞穴	xia jie dong xue	100
 下界塔	xia jie ta	100
 下界更新	xia jie geng xin	100
 下界更新原声带	xia jie geng xin yuan sheng dai	100
@@ -5155,6 +5197,7 @@ sort: by_weight
 下雨	xia yu	100
 携带版	xie dai ban	100
 携带版版本历史	xie dai ban ban ben li shi	100
+携带版版本概览	xie dai ban ban ben gai lan	100
 携带版版本记录	xie dai ban ban ben ji lu	100
 携带版服务器协议	xie dai ban fu wu qi xie yi	100
 携带版服务器软件	xie dai ban fu wu qi ruan jian	100
@@ -5613,6 +5656,7 @@ sort: by_weight
 沼泽小屋	zhao ze xiao wu	100
 沼泽橡树	zhao ze xiang shu	100
 沼泽山丘	zhao ze shan qiu	100
+沼泽刷怪塔	zhao ze shua guai ta	100
 沼泽村民	zhao ze cun min	100
 沼泽营地地图	zhao ze ying di di tu	100
 这不是铁镐么	zhe bu shi tie gao me	100
@@ -5863,6 +5907,7 @@ sort: by_weight
 直走廊	zhi zou lang	100
 制作	zhi zuo	100
 制作漂亮的地板	zhi zuo piao liang de di ban	100
+制作启动器	zhi zuo qi dong qi	100
 制作行为包	zhi zuo xing wei bao	100
 制作数据包	zhi zuo shu ju bao	100
 制作人员名单	zhi zuo ren yuan ming dan	100
@@ -5882,6 +5927,7 @@ sort: by_weight
 植物	zhi wu	100
 植物园	zhi wu yuan	100
 竹板	zhu ban	100
+猪鼻盾徽旗帜图案	zhu bi dun hui qi zhi tu an	100
 猪鼻盔甲纹饰	zhu bi kui jia wen shi	100
 猪鼻旗帜图案	zhu bi qi zhi tu an	100
 猪鼻纹饰盔甲	zhu bi wen shi kui jia	100
@@ -5995,6 +6041,7 @@ sort: by_weight
 主菜单	zhu cai dan	100
 主菜单音乐	zhu cai dan yin yue	100
 注册表	zhu ce biao	100
+蛛丝	zhu si	100
 猪随机器	zhu sui ji qi	100
 竹笋	zhu sun	100
 竹压力板	zhu ya li ban	100
@@ -6150,6 +6197,7 @@ sort: by_weight
 成书	cheng shu	100
 成书本	cheng shu ben	100
 成双成对	cheng shuang cheng dui	100
+橙色	cheng se	100
 橙色马铃薯皮	cheng se ma ling shu pi	100
 橙色带带釉陶瓦土	cheng se dai dai you tao wa tu	100
 橙色带釉陶瓦	cheng se dai you tao wa	100
@@ -6264,6 +6312,7 @@ sort: by_weight
 初始平台	chu shi ping tai	100
 初始房子	chu shi fang zi	100
 储存电路	chu cun dian lu	100
+储物袋	chu wu dai	100
 戳刺	chuo ci	100
 垂滴叶	chui di ye	100
 垂钓者陶片	chui diao zhe tao pian	100
@@ -6582,6 +6631,7 @@ sort: by_weight
 声音	sheng yin	100
 声音频率	sheng yin pin lv	100
 声音事件	sheng yin shi jian	100
+声音字幕	sheng yin zi mu	100
 声音抑制	sheng yin yi zhi	100
 声誉	sheng yu	100
 生鱼	sheng yu	100
@@ -6617,6 +6667,7 @@ sort: by_weight
 生物鱼	sheng wu yu	100
 手动打包机	shou dong da bao ji	100
 收纳袋	shou na dai	100
+首领僵尸	shou ling jiang shi	100
 收割者	shou ge zhe	100
 手机版	shou ji ban	100
 受击后伤害免疫	shou ji hou shang hai mian yi	100
@@ -6731,6 +6782,7 @@ sort: by_weight
 世界类型	shi jie lei xing	100
 世界高度	shi jie gao du	100
 世界格式	shi jie ge shi	100
+世界规则	shi jie gui ze	100
 世界加载屏幕	shi jie jia zai ping mu	100
 世界加载界面	shi jie jia zai jie mian	100
 世界加载荧幕	shi jie jia zai ying mu	100
@@ -7236,6 +7288,7 @@ sort: by_weight
 踪迹	zong ji	100
 棕床	zong chuang	100
 总数	zong shu	100
+棕色	zong se	100
 棕色马铃薯皮	zong se ma ling shu pi	100
 棕色蘑菇	zong se mo gu	100
 棕色哞菇	zong se mou gu	100
@@ -7288,6 +7341,7 @@ sort: by_weight
 紫珀双层台阶	zi po shuang ceng tai jie	100
 字幕	zi mu	100
 字符串标签	zi fu chuan biao qian	100
+自动钓鱼	zi dong diao yu	100
 自动农田	zi dong nong tian	100
 自动农场	zi dong nong chang	100
 自动弩	zi dong nu	100
@@ -7349,6 +7403,7 @@ sort: by_weight
 紫水晶碎片	zi shui jing sui pian	100
 自然生命恢复	zi ran sheng ming hui fu	100
 自然生成	zi ran sheng cheng	100
+紫色	zi se	100
 紫色马铃薯皮	zi se ma ling shu pi	100
 紫色风暴	zi se feng bao	100
 紫色带带釉陶瓦土	zi se dai dai you tao wa tu	100
@@ -7809,6 +7864,7 @@ sort: by_weight
 岩浆块	yan jiang kuai	100
 岩浆海	yan jiang hai	100
 岩浆湖	yan jiang hu	100
+岩浆池	yan jiang chi	100
 岩浆史莱姆	yan jiang shi lai mu	100
 烟熏	yan xun	100
 烟熏炉	yan xun lu	100
