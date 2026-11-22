@@ -6,7 +6,7 @@
 
 ---
 name: minecraft-cn
-version: "2026-11-15"
+version: "2026-11-22"
 sort: by_weight
 ...
 
@@ -55,6 +55,7 @@ sort: by_weight
 白色盾牌	bai se dun pai	100
 白色陶瓦	bai se tao wa	100
 白色蜡烛	bai se la zhu	100
+白色口袋唱片机	bai se kou dai chang pian ji	100
 白色混凝土	bai se hun ning tu	100
 白色僵尸	bai se jiang shi	100
 白色气球	bai se qi qiu	100
@@ -69,6 +70,7 @@ sort: by_weight
 白色染色玻璃	bai se ran se bo li	100
 白色坐垫	bai se zuo dian	100
 白色彩绘玻璃	bai se cai hui bo li	100
+白色随身唱片机	bai se sui shen chang pian ji	100
 白色羊毛	bai se yang mao	100
 白色有色玻璃	bai se you se bo li	100
 白色荧光棒	bai se ying guang bang	100
@@ -551,6 +553,7 @@ sort: by_weight
 品红色盾牌	pin hong se dun pai	100
 品红色陶瓦	pin hong se tao wa	100
 品红色蜡烛	pin hong se la zhu	100
+品红色口袋唱片机	pin hong se kou dai chang pian ji	100
 品红色混凝土	pin hong se hun ning tu	100
 品红色气球	pin hong se qi qiu	100
 品红色旗帜	pin hong se qi zhi	100
@@ -564,6 +567,7 @@ sort: by_weight
 品红色染色玻璃	pin hong se ran se bo li	100
 品红色坐垫	pin hong se zuo dian	100
 品红色彩绘玻璃	pin hong se cai hui bo li	100
+品红色随身唱片机	pin hong se sui shen chang pian ji	100
 品红色羊毛	pin hong se yang mao	100
 品红色有色玻璃	pin hong se you se bo li	100
 品红色荧光棒	pin hong se ying guang bang	100
@@ -1032,6 +1036,7 @@ sort: by_weight
 法器协同	fa qi xie tong	100
 发射器	fa she qi	100
 发射器矿车	fa she qi kuang che	100
+发射行为定义格式	fa she xing wei ding yi ge shi	100
 发送命令反馈	fa song ming ling fan kui	100
 发芽紫水晶	fa ya zi shui jing	100
 繁茂	fan mao	100
@@ -1124,6 +1129,7 @@ sort: by_weight
 防卫僵尸围城	fang wei jiang shi wei cheng	100
 房屋	fang wu	100
 房屋类型	fang wu lei xing	100
+飞盘	fei pan	100
 非门	fei men	100
 废土	fei tu	100
 非固体方块	fei gu ti fang kuai	100
@@ -1205,6 +1211,7 @@ sort: by_weight
 粉红色盾牌	fen hong se dun pai	100
 粉红色陶瓦	fen hong se tao wa	100
 粉红色蜡烛	fen hong se la zhu	100
+粉红色口袋唱片机	fen hong se kou dai chang pian ji	100
 粉红色花瓣	fen hong se hua ban	100
 粉红色花簇	fen hong se hua cu	100
 粉红色混凝土	fen hong se hun ning tu	100
@@ -1223,9 +1230,9 @@ sort: by_weight
 粉红色染色玻璃窗格	fen hong se ran se bo li chuang ge	100
 粉红色坐垫	fen hong se zuo dian	100
 粉红色彩绘玻璃	fen hong se cai hui bo li	100
+粉红色随身唱片机	fen hong se sui shen chang pian ji	100
 粉红色羊毛	fen hong se yang mao	100
 粉红色羊毛台阶	fen hong se yang mao tai jie	100
-粉红色羊毛楼梯	fen hong se yang mao lou ti	100
 粉红色羊毛双层台阶	fen hong se yang mao shuang ceng tai jie	100
 粉红色有色玻璃	fen hong se you se bo li	100
 粉红色荧光棒	fen hong se ying guang bang	100
@@ -1515,6 +1522,7 @@ sort: by_weight
 淡蓝色盾牌	dan lan se dun pai	100
 淡蓝色陶瓦	dan lan se tao wa	100
 淡蓝色蜡烛	dan lan se la zhu	100
+淡蓝色口袋唱片机	dan lan se kou dai chang pian ji	100
 淡蓝色混凝土	dan lan se hun ning tu	100
 淡蓝色气球	dan lan se qi qiu	100
 淡蓝色旗帜	dan lan se qi zhi	100
@@ -1528,6 +1536,7 @@ sort: by_weight
 淡蓝色染色玻璃	dan lan se ran se bo li	100
 淡蓝色坐垫	dan lan se zuo dian	100
 淡蓝色彩绘玻璃	dan lan se cai hui bo li	100
+淡蓝色随身唱片机	dan lan se sui shen chang pian ji	100
 淡蓝色羊毛	dan lan se yang mao	100
 淡蓝色有色玻璃	dan lan se you se bo li	100
 淡蓝色荧光棒	dan lan se ying guang bang	100
@@ -1561,6 +1570,7 @@ sort: by_weight
 淡灰色盾牌	dan hui se dun pai	100
 淡灰色陶瓦	dan hui se tao wa	100
 淡灰色蜡烛	dan hui se la zhu	100
+淡灰色口袋唱片机	dan hui se kou dai chang pian ji	100
 淡灰色混凝土	dan hui se hun ning tu	100
 淡灰色气球	dan hui se qi qiu	100
 淡灰色旗帜	dan hui se qi zhi	100
@@ -1574,6 +1584,7 @@ sort: by_weight
 淡灰色染色玻璃	dan hui se ran se bo li	100
 淡灰色坐垫	dan hui se zuo dian	100
 淡灰色彩绘玻璃	dan hui se cai hui bo li	100
+淡灰色随身唱片机	dan hui se sui shen chang pian ji	100
 淡灰色羊毛	dan hui se yang mao	100
 淡灰色有色玻璃	dan hui se you se bo li	100
 淡灰色挽具	dan hui se wan ju	100
@@ -2021,6 +2032,7 @@ sort: by_weight
 通告管理员命令	tong gao guan li yuan ming ling	100
 铜格栅	tong ge zha	100
 通过三角计算寻找要塞	tong guo san jiao ji suan xun zhao yao sai	100
+通关	tong guan	100
 铜光焕发	tong guang huan fa	100
 铜块	tong kuai	100
 铜傀儡	tong kui lei	100
@@ -2087,6 +2099,7 @@ sort: by_weight
 头颅头像旗帜图案	tou lu tou xiang qi zhi tu an	100
 头颅纹样陶片	tou lu wen yang tao pian	100
 头盔	tou kui	100
+投掷盘	tou zhi pan	100
 投掷器	tou zhi qi	100
 投掷物	tou zhi wu	100
 投手僵尸	tou shou jiang shi	100
@@ -2588,6 +2601,7 @@ sort: by_weight
 蓝色盾牌	lan se dun pai	100
 蓝色陶瓦	lan se tao wa	100
 蓝色蜡烛	lan se la zhu	100
+蓝色口袋唱片机	lan se kou dai chang pian ji	100
 蓝色火把	lan se huo ba	100
 蓝色混凝土	lan se hun ning tu	100
 蓝色鸡蛋	lan se ji dan	100
@@ -2603,6 +2617,7 @@ sort: by_weight
 蓝色染色玻璃	lan se ran se bo li	100
 蓝色坐垫	lan se zuo dian	100
 蓝色彩绘玻璃	lan se cai hui bo li	100
+蓝色随身唱片机	lan se sui shen chang pian ji	100
 蓝色烟花	lan se yan hua	100
 蓝色羊毛	lan se yang mao	100
 蓝色钥匙	lan se yao shi	100
@@ -2891,6 +2906,7 @@ sort: by_weight
 绿色盾牌	lv se dun pai	100
 绿色陶瓦	lv se tao wa	100
 绿色蜡烛	lv se la zhu	100
+绿色口袋唱片机	lv se kou dai chang pian ji	100
 绿色火把	lv se huo ba	100
 绿色混凝土	lv se hun ning tu	100
 绿色混凝土台阶	lv se hun ning tu tai jie	100
@@ -2908,10 +2924,10 @@ sort: by_weight
 绿色染色玻璃	lv se ran se bo li	100
 绿色坐垫	lv se zuo dian	100
 绿色彩绘玻璃	lv se cai hui bo li	100
+绿色随身唱片机	lv se sui shen chang pian ji	100
 绿色烟花	lv se yan hua	100
 绿色羊毛	lv se yang mao	100
 绿色羊毛台阶	lv se yang mao tai jie	100
-绿色羊毛楼梯	lv se yang mao lou ti	100
 绿色羊毛双层台阶	lv se yang mao shuang ceng tai jie	100
 绿色有色玻璃	lv se you se bo li	100
 绿色荧光棒	lv se ying guang bang	100
@@ -3176,6 +3192,7 @@ sort: by_weight
 关爱药水	guan ai yao shui	100
 广播命令方块输出	guang bo ming ling fang kuai shu chu	100
 光标	guang biao	100
+光盘刻录机	guang pan ke lu ji	100
 光明方块	guang ming fang kuai	100
 光灵弓	guang ling gong	100
 光灵箭	guang ling jian	100
@@ -3276,6 +3293,8 @@ sort: by_weight
 可疑砂砾	ke yi sha li	100
 可疑沙子	ke yi sha zi	100
 渴望披风	ke wang pi feng	100
+空白光盘	kong bai guang pan	100
+空白光碟	kong bai guang die	100
 恐怖怪声	kong bu guai sheng	100
 恐怖之杖	kong bu zhi zhang	100
 空房间	kong fang jian	100
@@ -3301,6 +3320,7 @@ sort: by_weight
 控制	kong zhi	100
 空置域	kong zhi yu	100
 口袋	kou dai	100
+口袋唱片机	kou dai chang pian ji	100
 扣下悬刀	kou xia xuan dao	100
 枯木	ku mu	100
 苦痛箭袋	ku tong jian dai	100
@@ -3554,6 +3574,7 @@ sort: by_weight
 黑色盾牌	hei se dun pai	100
 黑色陶瓦	hei se tao wa	100
 黑色蜡烛	hei se la zhu	100
+黑色口袋唱片机	hei se kou dai chang pian ji	100
 黑色混凝土	hei se hun ning tu	100
 黑色气球	hei se qi qiu	100
 黑色旗帜	hei se qi zhi	100
@@ -3567,6 +3588,7 @@ sort: by_weight
 黑色染色玻璃	hei se ran se bo li	100
 黑色坐垫	hei se zuo dian	100
 黑色彩绘玻璃	hei se cai hui bo li	100
+黑色随身唱片机	hei se sui shen chang pian ji	100
 黑色羊毛	hei se yang mao	100
 黑色有色玻璃	hei se you se bo li	100
 黑色挽具	hei se wan ju	100
@@ -3729,6 +3751,7 @@ sort: by_weight
 红色陶瓦	hong se tao wa	100
 红色蜡烛	hong se la zhu	100
 红色灌木	hong se guan mu	100
+红色口袋唱片机	hong se kou dai chang pian ji	100
 红色火把	hong se huo ba	100
 红色混凝土	hong se hun ning tu	100
 红色混凝土台阶	hong se hun ning tu tai jie	100
@@ -3754,6 +3777,7 @@ sort: by_weight
 红色染色玻璃	hong se ran se bo li	100
 红色坐垫	hong se zuo dian	100
 红色彩绘玻璃	hong se cai hui bo li	100
+红色随身唱片机	hong se sui shen chang pian ji	100
 红色烟花	hong se yan hua	100
 红色羊毛	hong se yang mao	100
 红色羊毛台阶	hong se yang mao tai jie	100
@@ -3927,6 +3951,8 @@ sort: by_weight
 会心一击	hui xin yi ji	100
 回响	hui xiang	100
 回响碎片	hui xiang sui pian	100
+回旋盘	hui xuan pan	100
+回旋碟	hui xuan die	100
 回血	hui xue	100
 灰床	hui chuang	100
 回声	hui sheng	100
@@ -3939,6 +3965,7 @@ sort: by_weight
 灰色盾牌	hui se dun pai	100
 灰色陶瓦	hui se tao wa	100
 灰色蜡烛	hui se la zhu	100
+灰色口袋唱片机	hui se kou dai chang pian ji	100
 灰色混凝土	hui se hun ning tu	100
 灰色气球	hui se qi qiu	100
 灰色旗帜	hui se qi zhi	100
@@ -3952,6 +3979,7 @@ sort: by_weight
 灰色染色玻璃	hui se ran se bo li	100
 灰色坐垫	hui se zuo dian	100
 灰色彩绘玻璃	hui se cai hui bo li	100
+灰色随身唱片机	hui se sui shen chang pian ji	100
 灰色羊毛	hui se yang mao	100
 灰色有色玻璃	hui se you se bo li	100
 灰色荧光棒	hui se ying guang bang	100
@@ -4012,6 +4040,7 @@ sort: by_weight
 黄绿色盾牌	huang lv se dun pai	100
 黄绿色陶瓦	huang lv se tao wa	100
 黄绿色蜡烛	huang lv se la zhu	100
+黄绿色口袋唱片机	huang lv se kou dai chang pian ji	100
 黄绿色混凝土	huang lv se hun ning tu	100
 黄绿色混凝土台阶	huang lv se hun ning tu tai jie	100
 黄绿色混凝土楼梯	huang lv se hun ning tu lou ti	100
@@ -4027,9 +4056,9 @@ sort: by_weight
 黄绿色坐垫	huang lv se zuo dian	100
 黄绿色色带带釉陶瓦土	huang lv se se dai dai you tao wa tu	100
 黄绿色色带釉陶瓦	huang lv se se dai you tao wa	100
+黄绿色随身唱片机	huang lv se sui shen chang pian ji	100
 黄绿色羊毛	huang lv se yang mao	100
 黄绿色羊毛台阶	huang lv se yang mao tai jie	100
-黄绿色羊毛楼梯	huang lv se yang mao lou ti	100
 黄绿色羊毛双层台阶	huang lv se yang mao shuang ceng tai jie	100
 黄绿色有色玻璃	huang lv se you se bo li	100
 黄绿色荧光棒	huang lv se ying guang bang	100
@@ -4058,6 +4087,7 @@ sort: by_weight
 黄色盾牌	huang se dun pai	100
 黄色陶瓦	huang se tao wa	100
 黄色蜡烛	huang se la zhu	100
+黄色口袋唱片机	huang se kou dai chang pian ji	100
 黄色混凝土	huang se hun ning tu	100
 黄色混凝土台阶	huang se hun ning tu tai jie	100
 黄色混凝土楼梯	huang se hun ning tu lou ti	100
@@ -4074,9 +4104,9 @@ sort: by_weight
 黄色染色玻璃	huang se ran se bo li	100
 黄色坐垫	huang se zuo dian	100
 黄色彩绘玻璃	huang se cai hui bo li	100
+黄色随身唱片机	huang se sui shen chang pian ji	100
 黄色羊毛	huang se yang mao	100
 黄色羊毛台阶	huang se yang mao tai jie	100
-黄色羊毛楼梯	huang se yang mao lou ti	100
 黄色羊毛双层台阶	huang se yang mao shuang ceng tai jie	100
 黄色杨树树叶	huang se yang shu shu ye	100
 黄色钥匙	huang se yao shi	100
@@ -4541,6 +4571,7 @@ sort: by_weight
 僵尸的头	jiang shi de tou	100
 僵尸头	jiang shi tou	100
 僵尸头颅	jiang shi tou lu	100
+僵尸骆驼	jiang shi luo tuo	100
 僵尸科医生	jiang shi ke yi sheng	100
 僵尸骑手	jiang shi qi shou	100
 僵尸骑士	jiang shi qi shi	100
@@ -4660,6 +4691,7 @@ sort: by_weight
 启动游戏	qi dong you xi	100
 其他数据格式	qi ta shu ju ge shi	100
 奇特盔甲	qi te kui jia	100
+气体	qi ti	100
 气球	qi qiu	100
 旗帜	qi zhi	100
 旗帜图案	qi zhi tu an	100
@@ -4977,6 +5009,7 @@ sort: by_weight
 青色盾牌	qing se dun pai	100
 青色陶瓦	qing se tao wa	100
 青色蜡烛	qing se la zhu	100
+青色口袋唱片机	qing se kou dai chang pian ji	100
 青色混凝土	qing se hun ning tu	100
 青色气球	qing se qi qiu	100
 青色旗帜	qing se qi zhi	100
@@ -4987,6 +5020,7 @@ sort: by_weight
 青色染料	qing se ran liao	100
 青色染色玻璃	qing se ran se bo li	100
 青色坐垫	qing se zuo dian	100
+青色随身唱片机	qing se sui shen chang pian ji	100
 青色羊毛	qing se yang mao	100
 青色有色玻璃	qing se you se bo li	100
 青色荧光棒	qing se ying guang bang	100
@@ -5883,6 +5917,7 @@ sort: by_weight
 窒息方块	zhi xi fang kuai	100
 执行上下文	zhi xing shang xia wen	100
 纸张	zhi zhang	100
+指针	zhi zhen	100
 吱吱作响	zhi zhi zuo xiang	100
 支柱	zhi zhu	100
 蜘蛛	zhi zhu	100
@@ -5899,6 +5934,7 @@ sort: by_weight
 掷出的末影珍珠	zhi chu de mo ying zhen zhu	100
 掷出的附魔之瓶	zhi chu de fu mo zhi ping	100
 掷出的鸡蛋	zhi chu de ji dan	100
+至深寒意	zhi shen han yi	100
 芝士	zhi shi	100
 芝士洞穴	zhi shi dong xue	100
 知识就是力量	zhi shi jiu shi li liang	100
@@ -6205,6 +6241,7 @@ sort: by_weight
 橙色盾牌	cheng se dun pai	100
 橙色陶瓦	cheng se tao wa	100
 橙色蜡烛	cheng se la zhu	100
+橙色口袋唱片机	cheng se kou dai chang pian ji	100
 橙色混凝土	cheng se hun ning tu	100
 橙色气球	cheng se qi qiu	100
 橙色旗帜	cheng se qi zhi	100
@@ -6218,6 +6255,7 @@ sort: by_weight
 橙色染色玻璃	cheng se ran se bo li	100
 橙色坐垫	cheng se zuo dian	100
 橙色彩绘玻璃	cheng se cai hui bo li	100
+橙色随身唱片机	cheng se sui shen chang pian ji	100
 橙色烟花	cheng se yan hua	100
 橙色羊毛	cheng se yang mao	100
 橙色杨树树叶	cheng se yang shu shu ye	100
@@ -6225,6 +6263,7 @@ sort: by_weight
 橙色荧光棒	cheng se ying guang bang	100
 橙色郁金香	cheng se yu jin xiang	100
 橙色挽具	cheng se wan ju	100
+冲锋	chong feng	100
 重复命令方块	chong fu ming ling fang kuai	100
 充能	chong neng	100
 充能等级	chong neng deng ji	100
@@ -6520,6 +6559,8 @@ sort: by_weight
 神秘商人	shen mi shang ren	100
 神庙	shen miao	100
 神殿	shen dian	100
+深度冰封	shen du bing feng	100
+深度冻结	shen du dong jie	100
 神龟	shen gui	100
 神龟之箭	shen gui zhi jian	100
 神龟药水	shen gui yao shui	100
@@ -6890,6 +6931,7 @@ sort: by_weight
 试玩	shi wan	100
 试玩版	shi wan ban	100
 试玩模式	shi wan mo shi	100
+饰纹陶片	shi wen tao pian	100
 饰纹陶罐	shi wen tao guan	100
 饰纹陶罐图案	shi wen tao guan tu an	100
 食物	shi wu	100
@@ -7261,6 +7303,7 @@ sort: by_weight
 凿刻铜块	zao ke tong kuai	100
 凿刻凝灰岩	zao ke ning hui yan	100
 凿刻硫黄	zao ke liu huang	100
+凿刻灵魂页岩	zao ke ling hun ye yan	100
 凿刻红沙岩	zao ke hong sha yan	100
 凿刻下界砖块	zao ke xia jie zhuan kuai	100
 凿刻朱砂块	zao ke zhu sha kuai	100
@@ -7299,6 +7342,7 @@ sort: by_weight
 棕色盾牌	zong se dun pai	100
 棕色陶瓦	zong se tao wa	100
 棕色蜡烛	zong se la zhu	100
+棕色口袋唱片机	zong se kou dai chang pian ji	100
 棕色混凝土	zong se hun ning tu	100
 棕色混凝土台阶	zong se hun ning tu tai jie	100
 棕色混凝土楼梯	zong se hun ning tu lou ti	100
@@ -7316,6 +7360,7 @@ sort: by_weight
 棕色染色玻璃	zong se ran se bo li	100
 棕色坐垫	zong se zuo dian	100
 棕色彩绘玻璃	zong se cai hui bo li	100
+棕色随身唱片机	zong se sui shen chang pian ji	100
 棕色羊毛	zong se yang mao	100
 棕色羊毛台阶	zong se yang mao tai jie	100
 棕色羊毛楼梯	zong se yang mao lou ti	100
@@ -7413,6 +7458,7 @@ sort: by_weight
 紫色盾牌	zi se dun pai	100
 紫色陶瓦	zi se tao wa	100
 紫色蜡烛	zi se la zhu	100
+紫色口袋唱片机	zi se kou dai chang pian ji	100
 紫色火把	zi se huo ba	100
 紫色混凝土	zi se hun ning tu	100
 紫色气球	zi se qi qiu	100
@@ -7428,6 +7474,7 @@ sort: by_weight
 紫色染色玻璃	zi se ran se bo li	100
 紫色坐垫	zi se zuo dian	100
 紫色彩绘玻璃	zi se cai hui bo li	100
+紫色随身唱片机	zi se sui shen chang pian ji	100
 紫色烟花	zi se yan hua	100
 紫色羊毛	zi se yang mao	100
 紫色有色玻璃	zi se you se bo li	100
@@ -7824,6 +7871,8 @@ sort: by_weight
 随机刻速率	sui ji ke su lv	100
 随机序列	sui ji xu lie	100
 随机序列保存格式	sui ji xu lie bao cun ge shi	100
+随身唱片机	sui shen chang pian ji	100
+随身音乐追加内容	sui shen yin yue zhui jia nei rong	100
 燧石	sui shi	100
 算术逻辑	suan shu luo ji	100
 损坏的铁砧	sun huai de tie zhen	100
@@ -8618,6 +8667,7 @@ sort: by_weight
 无缝石台阶	wu feng shi tai jie	100
 无缝石头台阶	wu feng shi tou tai jie	100
 无缝双石台阶	wu feng shuang shi tai jie	100
+舞动音乐附加内容	wu dong yin yue fu jia nei rong	100
 无敌模式	wu di mo shi	100
 无底漏斗	wu di lou dou	100
 无敌帧	wu di zhen	100
