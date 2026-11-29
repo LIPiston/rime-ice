@@ -6,7 +6,7 @@
 
 ---
 name: minecraft-cn
-version: "2026-11-22"
+version: "2026-11-29"
 sort: by_weight
 ...
 
@@ -1661,6 +1661,7 @@ sort: by_weight
 洞穴及悬崖	dong xue ji xuan ya	100
 洞穴蜘蛛	dong xue zhi zhu	100
 洞穴蜘蛛陷阱	dong xue zhi zhu xian jing	100
+洞穴沉积物	dong xue chen ji wu	100
 洞穴世界类型	dong xue shi jie lei xing	100
 洞穴游戏	dong xue you xi	100
 洞穴音效	dong xue yin xiao	100
@@ -1740,6 +1741,7 @@ sort: by_weight
 地狱	di yu	100
 地狱堡垒	di yu bao lei	100
 地狱门	di yu men	100
+地狱门加载器	di yu men jia zai qi	100
 地狱苗	di yu miao	100
 地狱洞穴	di yu dong xue	100
 地狱更新	di yu geng xin	100
@@ -2772,6 +2774,7 @@ sort: by_weight
 硫黄怪	liu huang guai	100
 硫黄尖锥	liu huang jian zhui	100
 硫黄墙	liu huang qiang	100
+硫黄锥	liu huang zhui	100
 硫黄砖	liu huang zhuan	100
 硫黄砖台阶	liu huang zhuan tai jie	100
 硫黄砖楼梯	liu huang zhuan lou ti	100
@@ -3024,7 +3027,9 @@ sort: by_weight
 格式化	ge shi hua	100
 格式化代码	ge shi hua dai ma	100
 格式化代码文本编辑器	ge shi hua dai ma wen ben bian ji qi	100
+格式化字符	ge shi hua zi fu	100
 格式化文本	ge shi hua wen ben	100
+个人披风	ge ren pi feng	100
 个人出生点	ge ren chu sheng dian	100
 个人资料	ge ren zi liao	100
 葛斯特纹样陶片	ge si te wen yang tao pian	100
@@ -3134,6 +3139,7 @@ sort: by_weight
 龟壳	gui ke	100
 规则	gui ze	100
 诡异	gui yi	100
+诡异孢子块	gui yi bao zi kuai	100
 诡异门	gui yi men	100
 诡异木	gui yi mu	100
 诡异木板	gui yi mu ban	100
@@ -3375,6 +3381,7 @@ sort: by_weight
 快捷键	kuai jie jian	100
 快照	kuai zhao	100
 快照版本安装	kuai zhao ban ben an zhuang	100
+快成功了	kuai cheng gong le	100
 快速通关	kuai su tong guan	100
 快速进入游戏	kuai su jin ru you xi	100
 快速潜行	kuai su qian xing	100
@@ -3818,6 +3825,7 @@ sort: by_weight
 护甲值条	hu jia zhi tiao	100
 护甲韧性	hu jia ren xing	100
 护甲座	hu jia zuo	100
+呼气计	hu qi ji	100
 呼吸	hu xi	100
 呼啸傀儡	hu xiao kui lei	100
 弧形屋顶	hu xing wu ding	100
@@ -4276,6 +4284,7 @@ sort: by_weight
 极恶女巫	ji e nv wu	100
 饥饿管理	ji e guan li	100
 饥饿值	ji e zhi	100
+加法器	jia fa qi	100
 家庭披风	jia ting pi feng	100
 佳酿纹样陶片	jia niang wen yang tao pian	100
 架构格式	jia gou ge shi	100
@@ -4618,6 +4627,7 @@ sort: by_weight
 经验修补	jing yan xiu bu	100
 经验修复	jing yan xiu fu	100
 经验值	jing yan zhi	100
+经验熔炉	jing yan rong lu	100
 精英力量弓	jing ying li liang gong	100
 举报	ju bao	100
 聚爆弩	ju bao nu	100
@@ -5174,7 +5184,9 @@ sort: by_weight
 夏季小更新	xia ji xiao geng xin	100
 下界	xia jie	100
 下界堡垒	xia jie bao lei	100
+下界孢子	xia jie bao zi	100
 下界门	xia jie men	100
+下界门加载器	xia jie men jia zai qi	100
 下界苗	xia jie miao	100
 下界木板	xia jie mu ban	100
 下界反应堆	xia jie fan ying dui	100
@@ -5781,6 +5793,7 @@ sort: by_weight
 中毒	zhong du	100
 中度锈蚀的切制铜楼梯	zhong du xiu shi de qie zhi tong lou ti	100
 中度锈蚀的切制涂蜡铜楼梯	zhong du xiu shi de qie zhi tu la tong lou ti	100
+重投	zhong tou	100
 重弩	zhong nu	100
 重力	zhong li	100
 重力方块	zhong li fang kuai	100
@@ -6113,6 +6126,7 @@ sort: by_weight
 砖纹旗帜图案	zhuan wen qi zhi tu an	100
 砖纹旗帜样式	zhuan wen qi zhi yang shi	100
 准则	zhun ze	100
+准则谓词	zhun ze wei ci	100
 装备	zhuang bei	100
 装备模型	zhuang bei mo xing	100
 装备资产	zhuang bei zi chan	100
@@ -6754,11 +6768,13 @@ sort: by_weight
 实体标签	shi ti biao qian	100
 实体方块	shi ti fang kuai	100
 实体附加值	shi ti fu jia zhi	100
+实体同步	shi ti tong bu	100
 实体类型	shi ti lei xing	100
 实体类型标签	shi ti lei xing biao qian	100
 实体格式	shi ti ge shi	100
 实体挤压	shi ti ji ya	100
 实体交互距离	shi ti jiao hu ju li	100
+实体渲染距离	shi ti xuan ran ju li	100
 实体选择器	shi ti xuan ze qi	100
 实体之瓶	shi ti zhi ping	100
 实体生成器	shi ti sheng cheng qi	100
@@ -7041,6 +7057,7 @@ sort: by_weight
 刷怪笼矿车	shua guai long kuang che	100
 刷怪笼陷阱	shua guai long xian jing	100
 刷怪机制	shua guai ji zhi	100
+刷怪距离	shua guai ju li	100
 刷怪箱	shua guai xiang	100
 刷怪箱矿车	shua guai xiang kuang che	100
 刷怪箱陷阱	shua guai xiang xian jing	100
@@ -7410,6 +7427,7 @@ sort: by_weight
 自定义实体	zi ding yi shi ti	100
 自定义世界	zi ding yi shi jie	100
 自定义世界生成	zi ding yi shi jie sheng cheng	100
+自定义载荷	zi ding yi zai he	100
 自定义字体	zi ding yi zi ti	100
 自定义村民交易	zi ding yi cun min jiao yi	100
 自定义游戏音乐	zi ding yi you xi yin yue	100
@@ -7754,6 +7772,7 @@ sort: by_weight
 存档会话锁文件格式	cun dang hui hua suo wen jian ge shi	100
 存档基础数据保存格式	cun dang ji chu shu ju bao cun ge shi	100
 存档基础数据存储格式	cun dang ji chu shu ju cun chu ge shi	100
+存档基础数据存储文件	cun dang ji chu shu ju cun chu wen jian	100
 存活	cun huo	100
 村庄	cun zhuang	100
 村庄地图	cun zhuang di tu	100
@@ -8230,6 +8249,7 @@ sort: by_weight
 隐身箭	yin shen jian	100
 隐身之箭	yin shen zhi jian	100
 隐身药水	yin shen yao shui	100
+引水	yin shui	100
 引燃几率	yin ran ji lv	100
 隐藏进度	yin cang jin du	100
 隐藏箱子	yin cang xiang zi	100
@@ -8651,6 +8671,7 @@ sort: by_weight
 物品修饰符	wu pin xiu shi fu	100
 物品修饰器	wu pin xiu shi qi	100
 物品展示	wu pin zhan shi	100
+物品重投	wu pin zhong tou	100
 物品生成器方块	wu pin sheng cheng qi fang kuai	100
 物品实体	wu pin shi ti	100
 物品子谓词	wu pin zi wei ci	100
