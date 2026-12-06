@@ -6,7 +6,7 @@
 
 ---
 name: minecraft-cn
-version: "2026-11-29"
+version: "2026-12-06"
 sort: by_weight
 ...
 
@@ -248,6 +248,7 @@ sort: by_weight
 波斯猫	bo si mao	100
 波纹边旗帜图案	bo wen bian qi zhi tu an	100
 波纹边旗帜样式	bo wen bian qi zhi yang shi	100
+避风港试炼	bi feng gang shi lian	100
 彼得宏特	bi de hong te	100
 比特	bi te	100
 避雷针	bi lei zhen	100
@@ -498,6 +499,7 @@ sort: by_weight
 破坏基岩	po huai ji yan	100
 破基岩	po ji yan	100
 破甲	po jia	100
+破碎	po sui	100
 破碎的铁砧	po sui de tie zhen	100
 破碎的热带高原	po sui de re dai gao yuan	100
 破碎的热带草原	po sui de re dai cao yuan	100
@@ -2415,6 +2417,7 @@ sort: by_weight
 兔子腿	tu zi tui	100
 兔子脚	tu zi jiao	100
 兔子刷怪蛋	tu zi shua guai dan	100
+突围	tu wei	100
 图案	tu an	100
 唾沫	tuo mo	100
 驼队	tuo dui	100
@@ -3131,6 +3134,7 @@ sort: by_weight
 怪物磨床	guai wu mo chuang	100
 怪物蛋	guai wu dan	100
 怪物猎人	guai wu lie ren	100
+怪物小队	guai wu xiao dui	100
 怪物产生器	guai wu chan sheng qi	100
 怪物生成	guai wu sheng cheng	100
 怪物刷新	guai wu shua xin	100
@@ -3355,6 +3359,7 @@ sort: by_weight
 苦力怕头像旗帜图案	ku li pa tou xiang qi zhi tu an	100
 苦力怕农场	ku li pa nong chang	100
 苦力怕形状	ku li pa xing zhuang	100
+苦力怕之战	ku li pa zhi zhan	100
 苦力怕状	ku li pa zhuang	100
 苦力怕刷怪蛋	ku li pa shua guai dan	100
 苦力怕刷怪塔	ku li pa shua guai ta	100
@@ -3452,6 +3457,7 @@ sort: by_weight
 海带机	hai dai ji	100
 海带种植	hai dai zhong zhi	100
 海带植株	hai dai zhi zhu	100
+海岛	hai dao	100
 海底	hai di	100
 海底废墟	hai di fei xu	100
 海底神庙	hai di shen miao	100
@@ -3687,6 +3693,7 @@ sort: by_weight
 红石钟	hong shi zhong	100
 红石中继器	hong shi zhong ji qi	100
 红石尘	hong shi chen	100
+红石城堡	hong shi cheng bao	100
 红石虫	hong shi chong	100
 红石闪光灯	hong shi shan guang deng	100
 红石时钟	hong shi shi zhong	100
@@ -4148,6 +4155,7 @@ sort: by_weight
 击打	ji da	100
 鸡蛋	ji dan	100
 极端特殊值的方块	ji duan te shu zhi de fang kuai	100
+极端数据值的方块	ji duan shu ju zhi de fang kuai	100
 击退	ji tui	100
 击退攻击	ji tui gong ji	100
 击退抗性	ji tui kang xing	100
@@ -4668,6 +4676,7 @@ sort: by_weight
 局域网	ju yu wang	100
 局域网联机	ju yu wang lian ji	100
 局域网连接	ju yu wang lian jie	100
+局外人	ju wai ren	100
 菌柄	jun bing	100
 菌碇	jun ding	100
 菌类	jun lei	100
@@ -5767,6 +5776,7 @@ sort: by_weight
 整理物品	zheng li wu pin	100
 整流全物品	zheng liu quan wu pin	100
 整合包	zheng he bao	100
+拯救	zheng jiu	100
 拯救村民大行动	zheng jiu cun min da xing dong	100
 整型标签	zheng xing biao qian	100
 正中靶心	zheng zhong ba xin	100
@@ -6814,6 +6824,7 @@ sort: by_weight
 试炼刷怪笼配置	shi lian shua guai long pei zhi	100
 试炼钥匙	shi lian yao shi	100
 矢量珍珠炮	shi liang zhen zhu pao	100
+失落的日记	shi luo de ri ji	100
 失落居所	shi luo ju suo	100
 石镐	shi gao	100
 尸傀	shi gui	100
@@ -6991,6 +7002,7 @@ sort: by_weight
 数据版本	shu ju ban ben	100
 数据包	shu ju bao	100
 数据包版本	shu ju bao ban ben	100
+数据包标签	shu ju bao biao qian	100
 数据包教程	shu ju bao jiao cheng	100
 数据包优化	shu ju bao you hua	100
 数据标签	shu ju biao qian	100
@@ -8098,6 +8110,7 @@ sort: by_weight
 用户界面	yong hu jie mian	100
 勇气之袋	yong qi zhi dai	100
 涌泉	yong quan	100
+勇闯下界	yong chuang xia jie	100
 勇往直下	yong wang zhi xia	100
 游牧世界	you mu shi jie	100
 右方括号	you fang kuo hao	100
@@ -8384,6 +8397,7 @@ sort: by_weight
 远古狩猎	yuan gu shou lie	100
 远古守卫者	yuan gu shou wei zhe	100
 远古残骸	yuan gu can hai	100
+远航	yuan hang	100
 圆环方块	yuan huan fang kuai	100
 元件	yuan jian	100
 远见	yuan jian	100
